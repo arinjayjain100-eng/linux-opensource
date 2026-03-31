@@ -114,7 +114,7 @@ Interactively asks the user three questions and composes a personalised open-sou
 ### Step 1 — Clone the repository
 
 ```bash
-git clone https://github.com/onkarjoshi25/Linux_OpenSource.git
+git clone https://github.com/arinjayjain100-eng/linux-opensource/
 cd linux-
 ```
 
